@@ -1,11 +1,6 @@
-
-Clink v1.6.12 is available.
-- To apply the update, run 'clink update'.
-- To stop checking for updates, run 'clink set clink.autoupdate off'.
-- To view the release notes, visit the Releases page:
-  https://github.com/chrisant996/clink/releases
-
 C:\Users\nicolas.glassey\OneDrive - Education Vaud\CPNV_ES\SYS\MON1\Labo
+
+```bash
 λ git clone https://github.com/NicolasGlassey/Labo.git
 Cloning into 'Labo'...
 remote: Enumerating objects: 3, done.
@@ -13,6 +8,7 @@ remote: Counting objects: 100% (3/3), done.
 remote: Compressing objects: 100% (2/2), done.
 remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
 Receiving objects: 100% (3/3), done.
+```
 
 C:\Users\nicolas.glassey\OneDrive - Education Vaud\CPNV_ES\SYS\MON1\Labo
 λ git remote -v
